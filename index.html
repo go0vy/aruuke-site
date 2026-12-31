@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#09080b" />
+  <title>Dear Aruuke ✦</title>
+  <meta name="description" content="A small note for you before 2027." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://foraruuke.fun/" />
+  <meta property="og:title" content="Dear Aruuke ✦" />
+  <meta property="og:description" content="A small note for you before 2027." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='translate(32 32)'%3E%3Cg fill='%23f3c6d8' opacity='0.88'%3E%3Cpath d='M0-4 C5-14 5-22 0-29 C-5-22 -5-14 0-4Z' transform='rotate(30)'/%3E%3Cpath d='M0-4 C5-14 5-22 0-29 C-5-22 -5-14 0-4Z' transform='rotate(150)'/%3E%3Cpath d='M0-4 C5-14 5-22 0-29 C-5-22 -5-14 0-4Z' transform='rotate(270)'/%3E%3C/g%3E%3Cg fill='%23fff3ec'%3E%3Cpath d='M0-3 C5.6-14 5.6-23 0-30 C-5.6-23 -5.6-14 0-3Z'/%3E%3Cpath d='M0-3 C5.6-14 5.6-23 0-30 C-5.6-23 -5.6-14 0-3Z' transform='rotate(120)'/%3E%3Cpath d='M0-3 C5.6-14 5.6-23 0-30 C-5.6-23 -5.6-14 0-3Z' transform='rotate(240)'/%3E%3C/g%3E%3Ccircle r='4.6' fill='%23f6c358'/%3E%3Ccircle r='2.1' fill='%23fff8d6'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="scene-canvas" aria-label="Трёхмерный букет из слов для Арууке"></canvas>
+  <div id="film-grain" aria-hidden="true"></div>
+
+  <div class="frame-mark" aria-hidden="true">2026 — 2027</div>
+
+  <nav id="scene-controls" class="scene-controls" aria-label="Управление сценой" aria-hidden="true">
+    <button id="btn-zoom" type="button" class="ctrl-word">приблизить</button>
+    <button id="btn-sound" type="button" class="ctrl-word">звук</button>
+    <button id="btn-restart" type="button" class="ctrl-word">сначала</button>
+  </nav>
+
+  <main id="letter-screen" class="letter-screen is-visible">
+    <article class="letter-column">
+      <p class="letter-date">31.12.2026 — 01.01.2027</p>
+      <h1 class="letter-title">Арууке,</h1>
+
+      <div class="letter-prose">
+        <p>Если оглянуться на весь уходящий 2026-й, среди сотен дней и событий именно ты оказалась для меня самым восхитительным человеком этого года. В тебе удивительно всё — от тёплой улыбки до того, сколько в тебе силы, дисциплины и света.</p>
+        <p>На 2027-й мне не хочется загадывать ничего громкого. Только одно — чтобы наше общение не потерялось в суете, не стихло и стало ещё ближе и теплее. Пусть новый год бережёт тебя и приносит всё, ради чего ты так стараешься.</p>
+        <p>Я собрал для тебя букет, который не завянет. Если присмотреться к лепесткам — в них спрятано то, что хочется тебе сказать.</p>
+      </div>
+
+      <div class="letter-cta">
+        <button id="open-bouquet-btn" type="button" class="text-trigger">открыть букет</button>
+        <span id="sound-hint" class="sound-hint">лучше со звуком</span>
+      </div>
+    </article>
+  </main>
+
+  <footer id="final-signoff" class="final-signoff" aria-hidden="true">
+    <p class="signoff-line">С наступающим 2027, Арууке</p>
+    <p class="signoff-sub signoff-desktop">двигай мышью, нажимай на слова или приблизь</p>
+    <p class="signoff-sub signoff-mobile">наклоняй телефон, води пальцем или нажимай на слова</p>
+  </footer>
+
+  <div id="bloom-words-layer" class="bloom-words-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
