@@ -368,11 +368,14 @@ body {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 500;
-  font-size: clamp(26px, 3vw, 31px);
-  line-height: 1.2;
+  font-size: clamp(24px, 2.8vw, 30px);
+  line-height: 1.24;
   color: #faf4ec;
+  background: rgba(9, 8, 11, 0.82);
+  padding: 6px 15px 8px;
+  border-radius: 5px;
   pointer-events: none;
-  will-change: transform, opacity, filter, letter-spacing;
+  will-change: transform, opacity;
   transform-origin: center center;
 }
 
@@ -383,6 +386,13 @@ body {
 
   .signoff-mobile {
     display: block;
+  }
+
+  .bloom-word {
+    white-space: normal;
+    text-align: center;
+    max-width: min(440px, calc(100vw - 36px));
+    padding: 6px 14px 8px;
   }
 }
 
@@ -427,9 +437,8 @@ body {
   }
 
   .bloom-word {
-    white-space: normal;
-    text-align: center;
-    max-width: calc(100vw - 44px);
-    font-size: clamp(21px, 5.5vw, 25px);
+    max-width: calc(100vw - 36px);
+    font-size: clamp(20px, 5.2vw, 24px);
+    padding: 5px 13px 7px;
   }
 }
